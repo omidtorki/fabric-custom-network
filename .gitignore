@@ -1,0 +1,9 @@
+# Ignore generated crypto material and artifacts
+organizations/
+channel-artifacts/
+
+# Ignore node modules for any potential client apps
+node_modules/
+
+# Ignore fabric-ca database files
+*.db
